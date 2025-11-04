@@ -1,0 +1,11 @@
+Repository URL: https://github.com/ManuelOcampo07/ManuelOcampo07-LAB6_CPAN213_MANUEL_OCAMPO_ORTEGON.git
+Student Name: Manuel Ocampo Ortegon
+Student ID: N01707308
+Lab: CPAN 213 – Lab 6
+Date: November 04, 2025
+
+Redux Features Implemented:
+- Todo slice with addTodo, toggleTodo, deleteTodo, and setFilter actions
+- Store configuration with Redux Toolkit
+- Connected TodoListScreen component using useSelector and useDispatch
+- Filter functionality (all, active, completed)
